@@ -1,0 +1,23 @@
+//cspell:disable
+.priserdv {
+
+    height: 40px;
+    width: 300px;
+    color: $orange;
+    border-color: $orange;
+    border-radius: 16px;
+    font-weight: bolder;
+    font-size: 15px;
+    font-style: italic;
+    background-color: $white;
+
+}
+
+.priserdv:hover {
+    height: 40px;
+    width: 300px;
+    color: $white;
+    border-color: $white;
+    background-color: $orange;
+    box-shadow: 1px 1px 1px 1px black;
+}
